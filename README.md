@@ -17,6 +17,33 @@ An independent, end-to-end basketball analytics platform designed to explore Mon
 
 ---
 
+## Dashboard Preview
+
+The following screenshots showcase the publicly deployed application using synthetic demonstration data.
+
+### Executive Overview
+
+![Executive Overview](assets/screenshots/executive-overview.png)
+
+### Interactive Analytics Modules
+
+| Team Analytics | Game Analysis |
+|---|---|
+| ![Team Analytics](assets/screenshots/team-analytics.png) | ![Game Analysis](assets/screenshots/game-analysis.png) |
+
+| Player Evaluation | Opponent Scouting |
+|---|---|
+| ![Player Evaluation](assets/screenshots/player-evaluation.png) | ![Opponent Scouting](assets/screenshots/opponent-scouting.png) |
+
+### Season Comparison
+
+![Season Comparison](assets/screenshots/season-comparison.png)
+
+[Explore the Interactive Dashboard](https://bobcat-analytics-lab.streamlit.app/)
+
+---
+
+
 ## Project Overview
 
 Bobcat Analytics Lab was developed to bridge the gap between traditional basketball box scores and actionable performance analysis.
@@ -167,7 +194,7 @@ Bobcat-Basketball-Analytics/
 │   └── config.toml
 ├── demo/
 │   └── bobcat_demo.db
-├── src/
+├── src/===========
 │   ├── 01_collect_data.py
 │   ├── 02_clean_data.py
 │   ├── 03_advanced_metrics.py
